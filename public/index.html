@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transpilador JS → Python</title>
+</head>
+<body class="fondo-app d-flex align-items-center min-vh-100 py-4">
+  <div class="container">
+    <div class="glass-card p-4 p-md-5 mx-auto">
+      
+      <div class="text-center mb-4">
+        <h1 class="fw-bold text-white mb-1 titulo-principal">Transpilador <span class="text-js">JavaScript</span>
+          <i class="fas fa-arrow-right mx-2 fs-4 text-info"></i>
+          <span class="text-py">Python</span>
+        </h1>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="editor-box">
+            <div class="editor-header d-flex justify-content-between align-items-center px-3 py-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="badge bg-warning text-dark">JavaScript</span>
+            </div>
+            <textarea id="jsInput" class="form-control editor-textarea font-monospace" rows="13" placeholder="// Escribe aquí tu código JavaScript"></textarea>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="editor-box">
+            <div class="editor-header d-flex justify-content-between align-items-center px-3 py-2">
+              <div class="d-flex align-items-center gap-2">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="badge bg-info text-dark">Python</span>
+            </div>
+            <textarea id="pyOutput" class="form-control editor-textarea font-monospace" rows="13" readonly></textarea>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 pt-2 d-flex gap-3 flex-wrap justify-content-center">
+        <button id="btnTranspilar" class="btn btn-glow-primary btn-lg px-4 fs-6 fw-semibold">
+          <i class="fas fa-sync-alt me-2"></i>Transpilar
+        </button>
+        <button id="btnLimpiar" class="btn btn-outline-light btn-lg px-4 fs-6">
+          <i class="fas fa-eraser me-2"></i>Limpiar
+        </button>
+        <button id="btnCopiar" class="btn btn-glow-success btn-lg px-4 fs-6 fw-semibold">
+          <i class="fas fa-copy me-2"></i>Copiar código resultante
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

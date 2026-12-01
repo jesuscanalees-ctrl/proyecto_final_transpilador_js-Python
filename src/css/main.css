@@ -1,0 +1,119 @@
+/* Fondo principal con degradado y luces sutiles */
+body.fondo-app {
+  background-color: #0b1120;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(56, 189, 248, 0.18) 0px, transparent 50%),
+    radial-gradient(at 85% 80%, rgba(16, 185, 129, 0.16) 0px, transparent 50%),
+    linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+  background-attachment: fixed;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Tarjeta principal efecto cristal */
+.glass-card {
+  max-width: 1180px;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+}
+
+.badge-tech {
+  background: rgba(56, 189, 248, 0.15);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.text-js {
+  color: #facc15;
+}
+
+.text-py {
+  color: #38bdf8;
+}
+
+/* Contenedor de cada editor */
+.editor-box {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.25s ease, transform 0.2s ease;
+}
+
+.editor-box:focus-within {
+  border-color: #38bdf8;
+}
+
+.editor-header {
+  background: #1e293b;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+/* Puntitos decorativos tipo macOS/VS Code */
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.dot-red { background-color: #ef4444; }
+.dot-yellow { background-color: #f59e0b; }
+.dot-green { background-color: #10b981; }
+
+/* Área de código oscura */
+.editor-textarea {
+  background-color: #090d16 !important;
+  color: #e2e8f0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 1rem;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.editor-textarea::placeholder {
+  color: #64748b;
+}
+
+.editor-textarea:focus {
+  box-shadow: none !important;
+}
+
+/* Botones con degradado y brillo */
+.btn-glow-primary {
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(14, 165, 233, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-glow-primary:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(14, 165, 233, 0.5);
+}
+
+.btn-glow-success {
+  background: linear-gradient(135deg, #059669, #10b981);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.btn-glow-success:hover {
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(16, 185, 129, 0.45);
+}
+
+.btn-outline-light {
+  border-radius: 10px;
+}
